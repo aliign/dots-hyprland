@@ -39,7 +39,7 @@ Scope {
     }
 
     function saveScreenshot() {
-    	root.action = RegionSelection.SnipAction.save
+    	root.action = RegionSelection.SnipAction.Save
     	root.selectionMode = RegionSelection.SelectionMode.RectCorners
     	GlobalStates.regionSelectorOpen = true
     }
