@@ -552,7 +552,7 @@ Singleton {
             }
 
             property JsonObject screenSnip: JsonObject {
-                property string savePath: "" // only copy to clipboard when empty
+                property string savePath: "$HOME/Pictures/Screenshots" // only copy to clipboard when empty
             }
 
             property JsonObject sounds: JsonObject {
