@@ -38,6 +38,12 @@ Scope {
         GlobalStates.regionSelectorOpen = true
     }
 
+    function saveScreenshot() {
+    	root.action = RegionSelection.SnipAction.save
+    	root.selectionMode = RegionSelection.SelectionMode.RectCorners
+    	GlobalStates.regionSelectorOpen = true
+    }
+
     function search() {
         root.action = RegionSelection.SnipAction.Search
         if (Config.options.search.imageSearch.useCircleSelection) {
@@ -95,6 +101,11 @@ Scope {
         description: "Takes a screenshot of the selected region"
         onPressed: root.screenshot()
     }
+	GlobalShortcut {
+		name: "regionScreenshotSave"
+		description: "Takes a screenshot of the selected region and saves it to a file"
+		onPressed: root.saveScreenshot()
+	}
     GlobalShortcut {
         name: "regionSearch"
         description: "Searches the selected region"
