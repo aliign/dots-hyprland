@@ -112,7 +112,7 @@ hl.bind("SUPER + V", hl.dsp.exec_cmd(
 hl.bind("SUPER + Period", hl.dsp.exec_cmd(
         qsIsAlive .. " || pkill fuzzel || " .. hyprScripts .. "/fuzzel-emoji.sh copy"),
     { description = "Utilities: Emoji >> clipboard" })
-hl.bind("SUPER + SHIFT + D", hl.dsp.global("quickshell:regionScreenshot"), { description = "Utilities: Screen snip" })
+hl.bind("SUPER + SHIFT + D", hl.dsp.global("quickshell:regionScreenshotSave"), { description = "Utilities: Screen snip" })
 hl.bind("SUPER + SHIFT + D",
     hl.dsp.exec_cmd(qsIsAlive .. " || pidof slurp || hyprshot --freeze --mode region --silent"))
 hl.bind("SUPER + D", hl.dsp.global("quickshell:regionScreenshot"), { description = "Utilities: Screen snip" })
