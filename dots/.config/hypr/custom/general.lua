@@ -2,6 +2,8 @@ hl.config({
     misc = {middle_click_paste = true}
 })
 
+hl.monitor({ output = "HDMI-A-1", reserved_area = { top = 0, bottom = 0, left = 18, right = 8 } })
+
 hl.monitor({
 	output = "DP-2",
 	mode = "1920x1080@100",
