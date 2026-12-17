@@ -50,7 +50,6 @@ hl.bind("CTRL + SUPER + R", hl.dsp.exec_cmd("killall ydotool qs quickshell; qs -
 hl.bind("SUPER + H", hl.dsp.exec_cmd("kitty"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("firefox"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("nautilus --new-window"))
-hl.bind("SUPER", hl.dsp.exec_cmd("pkill wofi || wofi --show drun"))
 hl.bind("SUPER + L", hl.dsp.global("quickshell:lock"))
 
 -- quit apps
